@@ -15,7 +15,7 @@ export default function App() {
   const [preselectedService, setPreselectedService] = useState('');
 
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/gmskyrock">
       <div className="flex min-h-screen flex-col bg-white text-charcoal">
         <Navbar />
         <main className="flex-1">
